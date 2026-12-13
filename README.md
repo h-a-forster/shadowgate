@@ -1,5 +1,7 @@
 # shadowgate
 
+> **Status: Completed / Frozen.** Published experiments are frozen pending any future open-weight cascade study; automated dependency updates are disabled.
+
 Confidence-gated LLM cascades that measure how often the cheap tier is wrong on the cases it
 answers alone.
 
